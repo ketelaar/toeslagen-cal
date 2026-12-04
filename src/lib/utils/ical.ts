@@ -19,7 +19,8 @@ function datesFor({ year, days }: ToeslagenYearData) {
 
 const toeslagenData: ToeslagenYearData[] = [
 	{ year: 2025, days: [20, 20, 20, 22, 20, 20, 21, 20, 22, 20, 20, 22] },
-	{ year: 2026, days: [20, 20, 20, 20, 20, 22, 20, 20, 21, 20, 20, 21] }
+	{ year: 2026, days: [20, 20, 20, 20, 20, 22, 20, 20, 21, 20, 20, 21] },
+	{ year: 2027, days: [20, 22, 22, 20, 20, 21, 20, 20, 20, 20, 22, 20] }
 ];
 
 const toeslagenDates: Date[] = toeslagenData
