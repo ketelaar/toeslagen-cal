@@ -47,5 +47,12 @@
 	"imports": {
 		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "26.14.0",
+			"onFail": "download"
+		}
 	}
 }
